@@ -6,7 +6,8 @@ This independent portfolio project demonstrates data cleaning, validation, formu
 
 ## Portfolio
 
-[View the complete Excel portfolio (PDF)](HR_Analytics_Excel_Portfolio_Interactive.pdf)
+- [View the complete Excel portfolio (PDF)](HR_Analytics_Excel_Portfolio_Interactive.pdf)
+- [Download the original Excel workbook](HR_Analytics_Excel_Dashboard.xlsx)
 
 ## Key skills demonstrated
 
